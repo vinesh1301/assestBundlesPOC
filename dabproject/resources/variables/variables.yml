@@ -1,0 +1,3 @@
+variables:
+  catalog_name:
+    default: ext_catalog
